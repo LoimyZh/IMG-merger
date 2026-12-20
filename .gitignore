@@ -1,0 +1,17 @@
+# Explicitly allow only project sources and redistributable assets.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/使用说明.md
+!/八款字体对照.png
+!/Main.cs
+!/Photo.cs
+!/Library.cs
+!/Printer.cs
+!/Main.xaml
+!/build.ps1
+!/fonts/
+/fonts/*
+!/fonts/*.ttf
+!/fonts/*-OFL.txt
