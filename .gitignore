@@ -15,3 +15,10 @@
 /fonts/*
 !/fonts/*.ttf
 !/fonts/*-OFL.txt
+!/docs/
+/docs/*
+!/docs/images/
+/docs/images/*
+!/docs/images/overview.png
+!/docs/images/guides.png
+!/docs/images/captions.png
