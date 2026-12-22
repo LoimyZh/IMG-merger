@@ -1,4 +1,6 @@
-# 拾光双拼 · PhotoPair 1S
+# 拾光双拼 · LumiPair
+
+**一张相纸，两段时光。**  Two moments. One print.
 
 把两张照片拼在一张 6 寸相纸上，沿中间剪开，就得到两张 **74 × 100 mm** 的拍立得风格小照片。适配小米照片打印机 1S，支持 Windows 离线排版与批量导出。
 
@@ -33,13 +35,13 @@
 
 ~~~powershell
 .\build.ps1
-.\PhotoPair-1S.exe
+.\LumiPair.exe
 ~~~
 
-构建完成后，单独复制生成的 PhotoPair-1S.exe 即可运行。以下自检命令不会发送打印任务，退出码 0 表示通过。
+构建完成后，单独复制生成的 LumiPair.exe 即可运行。以下自检命令不会发送打印任务，退出码 0 表示通过。
 
 ~~~powershell
-Start-Process .\PhotoPair-1S.exe -ArgumentList '--test' -Wait -PassThru | Select-Object ExitCode
+Start-Process .\LumiPair.exe -ArgumentList '--test' -Wait -PassThru | Select-Object ExitCode
 ~~~
 
 ## 素材来源

@@ -13,6 +13,8 @@ using System.Xml.Serialization;
 using System.Threading;
 using Forms=System.Windows.Forms;
 
+[assembly: AssemblyTitle("拾光双拼 · LumiPair")]
+[assembly: AssemblyProduct("LumiPair")]
 partial class MainUI {
     static readonly string[] papers={"#FFFFFF","#FFF6DF","#F5E8D7","#FCE4E7","#E1F1E7","#E0ECF8","#EFE6FA"};
     void Sides(){
@@ -194,7 +196,7 @@ partial class MainUI {
         Read();
         using(var dlg=new Forms.FolderBrowserDialog{Description="选择保存位置，将自动创建独立的双拼文件夹"}){
             if(dlg.ShowDialog()!=Forms.DialogResult.OK)return;
-            string dir=Path.Combine(dlg.SelectedPath,"PhotoPair_"+DateTime.Now.ToString("yyyyMMdd_HHmmss_fff"));
+            string dir=Path.Combine(dlg.SelectedPath,"LumiPair_"+DateTime.Now.ToString("yyyyMMdd_HHmmss_fff"));
             Directory.CreateDirectory(dir);
             timer.Stop();busy=true;cache.Clear();Get<DockPanel>("Root").IsEnabled=false;
             int total=Total;
@@ -301,7 +303,7 @@ partial class MainUI {
             var app=new Application();
             app.DispatcherUnhandledException+=(o,e)=>{MessageBox.Show(e.Exception.Message);e.Handled=true;};
             var ui=new MainUI();
-            if(args.Length==1&&args[0]=="--test"){ui.Test();if(Environment.GetEnvironmentVariable("PHOTOPAIR_SAMPLE")=="1")Specimen();return;}
+            if(args.Length==1&&args[0]=="--test"){ui.Test();if(Environment.GetEnvironmentVariable("LUMIPAIR_SAMPLE")=="1")Specimen();return;}
             if(args.Length>0)ui.Add(args);
             app.Run(ui.w);
         }catch(Exception ex){

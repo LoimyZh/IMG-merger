@@ -72,7 +72,7 @@ partial class MainUI {
             try{
                 using(var doc=new PrintDocument()){
                     doc.PrinterSettings=ps;doc.DefaultPageSettings=ps.DefaultPageSettings;
-                    doc.DocumentName="拾光双拼 · "+count+" 张";doc.PrintController=new StandardPrintController();
+                    doc.DocumentName="LumiPair · 拾光双拼 · "+count+" 张";doc.PrintController=new StandardPrintController();
                     int index=0;
                     var sheet=Print.Page(s,Pair(first),p=>new Source(p));
                     doc.PrintPage+=(o,e)=>{
